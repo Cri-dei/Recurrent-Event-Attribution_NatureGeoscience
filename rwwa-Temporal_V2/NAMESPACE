@@ -1,0 +1,37 @@
+# Exports of the user-facing functions; run roxygen2::document() to regenerate from the roxygen tags
+
+S3method(print, temporal_tables)
+
+# step 1: thresholds and exceedances
+export(exceedances)
+export(fit_threshold)
+# steps 2-3: logistic model and probability ratios
+export(fit_logistic)
+export(exc_prob)
+export(prob_k_in_n)
+export(temporal_ests)
+# uncertainty: observations (bootstrap) and large ensembles
+export(temporal_boot_ci)
+export(temporal_ensemble)
+export(temporal_ensemble_summary)
+export(temporal_pr_curves)
+# plots
+export(plot_logistic_fits)
+# tables
+export(temporal_attribution_tables)
+export(temporal_attribution_table)
+export(format_attribution_table)
+export(logistic_coef_table)
+export(write_temporal_tables)
+export(write_latex_table)
+# analysis helpers (inst/examples)
+export(temporal_pr)
+export(temporal_pr_table)
+export(temporal_prob_table)
+export(temporal_synthesis_input)
+export(plot_logistic_fit)
+export(plot_ensemble_logistic)
+export(plot_pr_curves)
+
+importFrom(rwwa, fit_ns, eff_return_level)
+importFrom(stats, setNames)

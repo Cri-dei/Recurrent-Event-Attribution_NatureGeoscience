@@ -1,0 +1,30 @@
+Package: rwwaTemporal
+Type: Package
+Title: Temporal Attribution of Recurrent and Compound Extremes
+Version: 0.2.0
+Authors@R: person("Cristina", "Deidda", email = "cristina.deidda@vub.be", role = c("aut", "cre"))
+Description: Extension of 'rwwa' for the attribution of recurrent and compound
+    extremes. Each variable is converted to binary exceedances of a stationary
+    T-year return level, the exceedances are related to smoothed global mean
+    surface temperature with a logistic model, and the change in the probability
+    of at least k exceedances in n years between the factual and counterfactual
+    climates is estimated with the binomial distribution. Uncertainty comes from
+    a parametric or nonparametric bootstrap for observations, and from the
+    spread across members for large ensembles. Results are returned as
+    publication-ready tables (CSV and LaTeX).
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    rwwa,
+    plyr,
+    stats,
+    utils
+Suggests:
+    ggplot2,
+    grid,
+    extRemes,
+    testthat (>= 3.0.0)
+Remotes: WorldWeatherAttribution/rwwa
+Config/testthat/edition: 3
+RoxygenNote: 7.3.2
